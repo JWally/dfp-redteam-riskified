@@ -107,3 +107,7 @@ payload per the recovered builder and shows the exact round-trip
 > `b64(encodeURIComponent(JSON)) + a static char shuffle` — no key, no HMAC,
 > reversible from the wire alone. The payload is readable and tamperable at
 > the client boundary (same class as SEON); the fraud verdict is server-side."*
+
+---
+
+> **2026-12-05 Deep Static RE Addendum:** Follow-up full-bundle static unpacking and re-validation findings are documented in [DEEP_STATIC_RE_2026_12_05.md](DEEP_STATIC_RE_2026_12_05.md) and integrated into [README.md](README.md).
